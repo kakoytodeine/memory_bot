@@ -1,0 +1,68 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+*.env
+.env.*
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyInstaller
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+.pytest_cache/
+.coverage.*
+
+# MyPy / Pylint
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+pylint-report.txt
+
+# Logs
+*.log
+logs/
+log/
+
+# Alembic migrations cache
+alembic/versions/*.pyc
+
+# Databases (если SQLite для разработки)
+*.db
+*.sqlite3
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# Local config
+config.local.*
+settings.local.*
